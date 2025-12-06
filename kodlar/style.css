@@ -1,0 +1,483 @@
+
+html:hover{
+
+cursor:crosshair;
+
+}
+
+*{ 
+     box-sizing: border-box ; }
+    
+     
+body{ 
+     overflow-x: hidden; margin: 5px ; padding: 0px ; }
+
+
+a{
+
+text-decoration: none;
+
+}
+
+#kapsayici{
+
+display: grid;
+grid-template-columns:  20% 70% ;
+gap: 20px ;
+padding: 15px ;
+padding-bottom: 50px ;
+background-color: black ;
+
+
+
+}
+
+
+#logo{
+ width: 100% ; 
+ border-radius: 20% ;   
+border: 3px white dotted ;
+box-shadow: 0px 0px 10px 10px white ;
+
+ }
+
+
+#arama-kap{
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+
+
+}
+
+#arama{
+
+width: 100% ;
+height: 50px ;
+text-align: center;
+border-radius:  200px 200px 200px 200px ;
+border: 3px solid rgb(0, 0, 0) ;
+box-shadow:  0px 0px 10px 10px white  ;
+
+
+
+
+}
+
+#alt-katolog{
+
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: row;
+flex-wrap: wrap;
+text-align: center;
+gap: 10px ;
+margin-top: 20px ;
+
+
+}
+
+.oyuns{
+
+border: solid 4px black ; 
+border-radius: 5% ;
+padding: 5px ;
+
+
+}
+
+
+#vs-h3{
+
+background-color: rgb(0, 4, 255); 
+padding: 10px ;
+ margin: 1px ;
+border-radius: 20% ; 
+border: black double 2px ;
+color: rgb(255, 255, 255);
+
+
+}
+
+#js-h3{
+
+background-color: rgb(255, 0, 0); 
+padding: 10px ;
+ margin: 1px ;
+border-radius: 20% ; 
+border: black double 2px ;
+color: rgb(255, 255, 255);
+
+
+
+}
+
+#kato{
+
+text-align: center;  
+padding-bottom: 20px ;
+background:  linear-gradient( 180deg , black , rgb(136, 133, 133)   ) ;
+ color: white;
+ margin-bottom: 10px ;
+ margin-top: 1px ;
+ margin-left: 0px ;
+ margin-right: 0px ;
+
+
+}
+
+#alt{
+
+display: flex;
+align-items: center;
+justify-content: center;
+flex-wrap: wrap;
+background-color: rgb(0, 0, 0);    
+width: 100% ; 
+height: auto ;
+margin-top: 20px ;
+padding: 40px ;
+opacity: .7 ;
+gap: 20px ;
+border-radius: 50px 50px 50px 50px ;
+
+
+}
+
+#bana-ul{
+
+text-align: center;  
+padding-bottom: 20px ;
+background:  radial-gradient( rgb(0, 0, 0) , black , rgb(255, 255, 255)   ) ;
+opacity: .8 ;
+ color: white;
+ border-radius:  200px 200px 200px 200px ;
+ margin-bottom: 10px ;
+ margin-top: 20px ;
+ margin-left: 0px ;
+ margin-right: 0px ;
+
+
+
+
+}
+
+.bana-ulas-resim{
+
+width: 150px ;
+border-radius: 90% ;
+
+
+}
+
+.renk{
+
+color: white ;
+text-align: center;
+
+}
+
+.renk-cer{
+
+border: white dotted 6px  ;
+padding: 20px ;
+border-radius: 50px 50px 50px 50px ;
+width: 45% ;
+
+
+}
+
+
+
+#whatsapp{
+
+padding: 31px ;
+
+
+
+}
+
+
+#youtube{
+
+padding: 41px ;
+
+
+
+}
+
+
+.resim-boyut{
+
+text-align: start;
+padding: 5px ;
+border: solid 4px white;
+border-radius: 200px 200px 200px 200px ;
+transition: all 2s;
+
+
+
+}
+
+
+#web-tas{
+
+transition: all 1s;
+
+
+
+}
+
+#web-tas:hover{
+
+transform: scale(1.1);  
+margin: 20px; 
+cursor: pointer;  
+
+}
+
+#js-tas{
+
+transition: all 1s;
+
+}
+
+#js-tas:hover{
+
+transform: scale(1.1);  
+margin: 20px;  
+cursor: pointer; 
+
+
+}
+
+#ing{
+
+transition: all 1s;
+
+}
+
+#ing:hover{
+
+transform: scale(1.1);  
+margin: 20px; 
+cursor: pointer;  
+
+
+}
+
+#iletisim{
+
+text-align: center;
+
+
+}
+
+#iletisim-alt{
+
+display: inline-block;     
+border-radius: 50px 50px 50px 50px ;
+border:  4px solid black ;
+padding: 20px ;
+margin-top: 40px ;
+
+
+}
+
+#form-tasarim{
+
+width: 100% ;
+height: 150px ;
+
+}
+
+#form-input{
+
+width: 100% ;
+padding-bottom: 100px ;
+
+}
+
+
+
+  #udemy-alt-span{
+
+background-color: rgb(149, 36, 177);
+padding: 15px ;
+border-radius: 100% ;
+color: white ;
+
+
+  }
+
+
+#udemy-alt-baslik{ 
+  
+  display: none;
+  margin-top: 30px ;
+
+  
+  }
+
+
+  #ig-alt-baslik{
+
+  display: none;
+  margin-top: 30px ;
+
+
+  }
+
+
+  #ig-alt-span{
+
+background-color: rgb(248, 4, 248);
+padding: 15px ;
+border-radius: 100% ;
+color: rgb(255, 255, 255) ;
+
+
+  }
+
+
+#wp-alt-baslik{
+
+  display: none;
+  margin-top: 30px ;
+
+
+
+}
+
+
+#wp-alt-span{
+
+background-color: rgb(59, 150, 17);
+padding: 15px ;
+border-radius: 100% ;
+color: rgb(255, 255, 255) ;
+
+
+}
+
+#git-alt-baslik{
+
+ display: none;
+  margin-top: 30px ;
+
+
+
+}
+
+#git-alt-span{
+
+background-color: rgb(255, 255, 255);
+padding: 15px ;
+border-radius: 100% ;
+color: rgb(0, 0, 0) ;
+
+
+
+
+}
+
+#linked-alt-baslik{
+
+     display: none;
+  margin-top: 30px ;
+
+
+
+
+}
+
+#linked-alt-span{
+
+background-color: rgb(13, 74, 187);
+padding: 15px ;
+border-radius: 100% ;
+color: rgb(255, 255, 255) ;
+
+
+
+
+}
+
+#yt-alt-baslik{
+
+
+     display: none;
+  margin-top: 30px ;
+
+
+
+}
+
+#yt-alt-span{
+
+background-color: rgb(252, 4, 4);
+padding: 15px ;
+border-radius: 100% ;
+color: rgb(255, 255, 255) ;
+
+
+
+
+
+}
+
+
+
+
+@media (max-width: 500px ) {
+
+
+#alt-katolog{
+
+flex-direction: column;
+
+}
+
+
+
+}
+
+@media (max-width: 900px){
+
+.renk-cer{
+
+width: 100% ;
+
+}
+
+.resim-boyut{
+
+text-align: center;
+
+
+}
+
+
+
+.bana-ulas-resim{
+
+width: 120px ;
+border-radius: 90% ;
+
+
+
+}
+
+
+
+}
+
+@media (min-width: 901px){
+
+
+
+}
